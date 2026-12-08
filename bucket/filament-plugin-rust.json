@@ -1,17 +1,17 @@
 {
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Scaffold, verify and publish open-source Filament plugins with multi-branch git (1.x, 2.x, 3.x mapped to Filament majors).",
   "homepage": "https://github.com/jeffersongoncalves/filament-plugin-rust",
   "license": "MIT",
   "notes": "Installs as `filament-plugin`. Run `composer global remove jeffersongoncalves/filament-plugin-cli` first if you have the PHP version.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jeffersongoncalves/filament-plugin-rust/releases/download/0.0.0/filament-plugin-rust-0.0.0-x86_64-pc-windows-msvc.zip",
-      "hash": ""
+      "url": "https://github.com/jeffersongoncalves/filament-plugin-rust/releases/download/0.1.0/filament-plugin-rust-0.1.0-x86_64-pc-windows-msvc.zip",
+      "hash": "a3e4d5b3e51e6c21584b80a0f2bf09cb95238a94692ab91d7a2b80d63c5b214e"
     },
     "arm64": {
-      "url": "https://github.com/jeffersongoncalves/filament-plugin-rust/releases/download/0.0.0/filament-plugin-rust-0.0.0-aarch64-pc-windows-msvc.zip",
-      "hash": ""
+      "url": "https://github.com/jeffersongoncalves/filament-plugin-rust/releases/download/0.1.0/filament-plugin-rust-0.1.0-aarch64-pc-windows-msvc.zip",
+      "hash": "a3cfe94a28f257b6864a3a0007590c08ce1cdfd203f72a4e371b3e1f33f15a7c"
     }
   },
   "bin": "filament-plugin.exe",
