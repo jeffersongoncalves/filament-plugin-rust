@@ -1,0 +1,36 @@
+[package]
+name = "filament-plugin-rust"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Scaffold, verify and publish open-source Filament plugins with multi-branch git (1.x, 2.x, 3.x mapped to Filament majors), fully non-interactive."
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/filament-plugin-rust"
+readme = "README.md"
+keywords = ["filament", "laravel", "scaffold", "plugin", "cli"]
+categories = ["command-line-utilities"]
+exclude = ["/banners", "/bucket", "/.github"]
+
+[[bin]]
+name = "filament-plugin"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.6", features = ["derive"] }
+serde = "1"
+serde_json = { version = "1", features = ["preserve_order"] }
+self_update = { version = "1.3", default-features = false, features = ["ureq", "rustls", "github", "archive-zip", "compression-zip-deflate", "archive-tar", "compression-tar-gz"] }
+self-replace = "1"
+terminal_size = "0.4"
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_System_Console"] }
+
+[dev-dependencies]
+mockito = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

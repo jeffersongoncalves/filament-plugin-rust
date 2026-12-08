@@ -1,0 +1,28 @@
+INFO  Scaffolded jeffersongoncalves/filament-ban at ban (branches: 1.x).  
+
+  write .editorconfig
+  write .gitattributes
+  write .gitignore
+  write LICENSE.md
+  write CHANGELOG.md
+  write phpstan.neon.dist
+  write phpunit.xml.dist
+  write README.md
+  write config/filament-ban.php
+  write tests/Pest.php
+  write tests/Fixtures/TestPanelProvider.php
+  write tests/TestCase.php
+  write src/BanServiceProvider.php
+  write src/BanPlugin.php
+  write .github/workflows/pint.yml
+  write .github/workflows/phpstan.yml
+  write .github/workflows/update-changelog.yml
+  write .github/workflows/dependabot-auto-merge.yml
+  write (force) composer.json
+  write (force) .github/workflows/tests.yml
+
+   INFO  Next steps:  
+
+  - write the plugin, commit it on every branch
+  - filament-plugin verify --path=ban
+  - filament-plugin publish jeffersongoncalves/filament-ban --path=ban --topics=laravel,filament,filament-plugin

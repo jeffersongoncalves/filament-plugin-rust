@@ -1,0 +1,13 @@
+INFO  Branch 3.x added to jeffersongoncalves/filament-ban at br.  
+
+  write (force) composer.json
+  write (force) .github/workflows/tests.yml
+  git: git checkout -q -b 3.x ok
+  git: git add . ok
+  git: git commit -q -m "feat: upgrade to Filament v5 compatibility" ok
+
+   INFO  Next steps:  
+
+  - rm -f composer.lock && composer install
+  - vendor/bin/pest
+  - git push -u origin 3.x

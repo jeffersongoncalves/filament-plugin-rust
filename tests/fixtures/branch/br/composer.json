@@ -1,0 +1,28 @@
+{
+    "name": "jeffersongoncalves/filament-ban",
+    "description": "Ban and unban any Eloquent model from Filament tables — ünïcode / slash",
+    "keywords": [
+        "laravel",
+        "filament",
+        "ban"
+    ],
+    "authors": [
+        {
+            "name": "Jefferson Gonçalves",
+            "email": "gerson.simao.92@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "cybercog/laravel-ban": "^4.10",
+        "filament/filament": "^5.0"
+    },
+    "extra": [],
+    "config": {
+        "sort-packages": true
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0|^11.0"
+    }
+}

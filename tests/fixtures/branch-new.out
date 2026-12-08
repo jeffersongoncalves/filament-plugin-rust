@@ -1,0 +1,13 @@
+INFO  Branch 2.x added to acme/filament-new-thing at brnew.  
+
+  write (force) composer.json
+  write (force) .github/workflows/tests.yml
+  git: git checkout -q -b 2.x ok
+  git: git add . ok
+  git: git commit -q -m "feat: upgrade to Filament v4 compatibility" ok
+
+   INFO  Next steps:  
+
+  - rm -f composer.lock && composer install
+  - vendor/bin/pest
+  - git push -u origin 2.x

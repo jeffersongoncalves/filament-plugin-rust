@@ -1,0 +1,37 @@
+INFO  [dry-run] Scaffolded acme/filament-widget at dry (branches: 1.x, 2.x).  
+
+  write (dry-run) .editorconfig
+  write (dry-run) .gitattributes
+  write (dry-run) .gitignore
+  write (dry-run) LICENSE.md
+  write (dry-run) CHANGELOG.md
+  write (dry-run) phpstan.neon.dist
+  write (dry-run) phpunit.xml.dist
+  write (dry-run) README.md
+  write (dry-run) config/filament-widget.php
+  write (dry-run) tests/Pest.php
+  write (dry-run) tests/Fixtures/TestPanelProvider.php
+  write (dry-run) tests/TestCase.php
+  write (dry-run) src/WidgetServiceProvider.php
+  write (dry-run) src/WidgetPlugin.php
+  write (dry-run) .github/workflows/pint.yml
+  write (dry-run) .github/workflows/phpstan.yml
+  write (dry-run) .github/workflows/update-changelog.yml
+  write (dry-run) .github/workflows/dependabot-auto-merge.yml
+  write (force, dry-run) composer.json
+  write (force, dry-run) .github/workflows/tests.yml
+  write (force, dry-run) composer.json
+  write (force, dry-run) .github/workflows/tests.yml
+  git: (dry-run) git init -q
+  git: (dry-run) git checkout -q -B 1.x
+  git: (dry-run) git add .
+  git: (dry-run) git commit -q -m "feat: scaffold plugin structure (1.x, Filament v4)"
+  git: (dry-run) git checkout -q -b 2.x
+  git: (dry-run) git add .
+  git: (dry-run) git commit -q -m "feat: upgrade to Filament v5 compatibility"
+
+   INFO  Next steps:  
+
+  - write the plugin, commit it on every branch
+  - filament-plugin verify --path=dry
+  - filament-plugin publish acme/filament-widget --path=dry --topics=laravel,filament,filament-plugin

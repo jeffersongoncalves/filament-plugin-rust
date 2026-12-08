@@ -1,0 +1,42 @@
+INFO  Scaffolded acme/filament-widget at multi (branches: 1.x, 2.x, 3.x).  
+
+  write .editorconfig
+  write .gitattributes
+  write .gitignore
+  write LICENSE.md
+  write CHANGELOG.md
+  write phpstan.neon.dist
+  write phpunit.xml.dist
+  write README.md
+  write config/filament-widget.php
+  write tests/Pest.php
+  write tests/Fixtures/TestPanelProvider.php
+  write tests/TestCase.php
+  write src/WidgetServiceProvider.php
+  write src/WidgetPlugin.php
+  write .github/workflows/pint.yml
+  write .github/workflows/phpstan.yml
+  write .github/workflows/update-changelog.yml
+  write .github/workflows/dependabot-auto-merge.yml
+  write (force) composer.json
+  write (force) .github/workflows/tests.yml
+  write (force) composer.json
+  write (force) .github/workflows/tests.yml
+  write (force) composer.json
+  write (force) .github/workflows/tests.yml
+  git: git init -q ok
+  git: git checkout -q -B 1.x ok
+  git: git add . ok
+  git: git commit -q -m "feat: scaffold plugin structure (1.x, Filament v3)" ok
+  git: git checkout -q -b 2.x ok
+  git: git add . ok
+  git: git commit -q -m "feat: upgrade to Filament v4 compatibility" ok
+  git: git checkout -q -b 3.x ok
+  git: git add . ok
+  git: git commit -q -m "feat: upgrade to Filament v5 compatibility" ok
+
+   INFO  Next steps:  
+
+  - write the plugin, commit it on every branch
+  - filament-plugin verify --path=multi
+  - filament-plugin publish acme/filament-widget --path=multi --topics=laravel,filament,filament-plugin

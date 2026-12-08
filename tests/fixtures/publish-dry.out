@@ -1,0 +1,16 @@
+(dry-run) gh repo create acme/filament-widget --public --source . --remote origin --description A widget
+  (dry-run) gh repo edit acme/filament-widget --enable-wiki=false --enable-projects=false --add-topic laravel --add-topic filament
+  (dry-run) gh api -X PUT repos/acme/filament-widget/immutable-releases
+  (dry-run) git push -u origin 1.x
+  (dry-run) git push -u origin 2.x
+  (dry-run) git push -u origin 3.x
+  (dry-run) gh repo edit acme/filament-widget --default-branch 3.x
+  (dry-run) wait for acme/laravel-thing 1.0.0 on Packagist
+  (dry-run) gh release create 1.0.0 --repo acme/filament-widget --target 1.x --title 1.0.0 --latest=false --notes First release for Filament 3.x.
+  (dry-run) gh release create 2.0.0 --repo acme/filament-widget --target 2.x --title 2.0.0 --latest=false --notes First release for Filament 4.x.
+  (dry-run) gh release create 3.0.0 --repo acme/filament-widget --target 3.x --title 3.0.0 --latest --notes First release for Filament 5.x.
+  (dry-run) packagist submit acme/filament-widget
+
+   INFO  [dry-run] acme/filament-widget published: 1.x, 2.x, 3.x (3.x is latest).  
+
+   WARN  Upload the banner as the social preview: https://github.com/acme/filament-widget/settings.

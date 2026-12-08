@@ -1,0 +1,14 @@
+INFO  [dry-run] Branch 2.x added to acme/filament-new-thing at brnew.  
+
+  write (force, dry-run) composer.json
+  write (force, dry-run) .github/workflows/tests.yml
+  git: (dry-run) git checkout -q master
+  git: (dry-run) git checkout -q -b 2.x
+  git: (dry-run) git add .
+  git: (dry-run) git commit -q -m "feat: upgrade to Filament v4 compatibility"
+
+   INFO  Next steps:  
+
+  - rm -f composer.lock && composer install
+  - vendor/bin/pest
+  - git push -u origin 2.x
