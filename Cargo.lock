@@ -459,21 +459,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "64cd1e32ddd350061ae6edb1b082d7c54915b5c672c389143b9a63403a109f24"
 
 [[package]]
-name = "filament-plugin-rust"
-version = "0.1.1"
-dependencies = [
- "clap",
- "mockito",
- "self-replace",
- "self_update",
- "serde",
- "serde_json",
- "terminal_size",
- "ureq",
- "windows-sys 0.101.0",
-]
-
-[[package]]
 name = "filetime"
 version = "0.2.30"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -890,6 +875,21 @@ name = "itoa"
 version = "1.0.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
+
+[[package]]
+name = "jeffersongoncalves-filament-plugin-rust"
+version = "0.1.2"
+dependencies = [
+ "clap",
+ "mockito",
+ "self-replace",
+ "self_update",
+ "serde",
+ "serde_json",
+ "terminal_size",
+ "ureq",
+ "windows-sys 0.101.0",
+]
 
 [[package]]
 name = "jni"

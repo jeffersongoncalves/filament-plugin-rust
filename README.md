@@ -37,7 +37,7 @@ winget install JeffersonGoncalves.FilamentPluginRust
 **Cargo**
 
 ```console
-cargo install filament-plugin-rust
+cargo install jeffersongoncalves-filament-plugin-rust
 ```
 
 **Download**: grab the archive for your machine from [Releases](https://github.com/jeffersongoncalves/filament-plugin-rust/releases) (`x86_64-pc-windows-msvc` for most PCs, `aarch64-pc-windows-msvc` for ARM) and put `filament-plugin.exe` in a folder on your `PATH`. Linux (static musl) and macOS builds are there too.
